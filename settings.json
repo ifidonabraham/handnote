@@ -1,0 +1,11 @@
+{
+    "name": "MyApplication",
+    "version": "1.0.0",
+    "settings": {
+        "theme": "dark",
+        "notifications": true,
+        "autoUpdate": false,
+        "language": "en-US"
+    }
+    
+}

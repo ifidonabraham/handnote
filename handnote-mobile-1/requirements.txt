@@ -1,0 +1,6 @@
+Kivy==2.1.0
+nltk==3.6.7
+wordfreq==2.0.0
+vosk==0.3.30
+pyaudio==0.2.11
+jsonschema==4.4.0

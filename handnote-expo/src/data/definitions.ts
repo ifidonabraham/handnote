@@ -1,0 +1,21 @@
+export const DEFINITIONS: Record<string, string> = {
+  ability: 'the power or skill to do something.',
+  analysis: 'the detailed examination of the elements or structure of something.',
+  architecture: 'the art or practice of designing and building structures or systems.',
+  clarity: 'the quality of being easy to understand.',
+  context: 'the circumstances that form the setting for an idea or event.',
+  design: 'a plan or drawing produced to show the look and function of something.',
+  device: 'a piece of equipment made for a particular purpose.',
+  format: 'the way in which something is arranged or presented.',
+  function: 'an activity or purpose natural to a person or thing.',
+  idea: 'a thought or suggestion as to a possible course of action.',
+  note: 'a brief record of facts, thoughts, or reminders.',
+  preview: 'an advance view or display of something that will be shown later.',
+  project: 'a planned piece of work with a specific goal.',
+  react: 'a JavaScript library for building user interfaces.',
+  responsive: 'able to adapt to different screen sizes and inputs.',
+  summary: 'a brief statement that presents the main points.',
+  theme: 'a visual style or organizing idea.',
+  typing: 'the action of writing text using a keyboard.',
+  write: 'mark letters or words on a surface or screen.'
+};
